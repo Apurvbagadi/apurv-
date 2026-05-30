@@ -1,0 +1,57 @@
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+c = int(input("Enter third number: "))
+
+if a >= b and a >= c:
+    print("Greatest number is:", a)
+elif b >= a and b >= c:
+    print("Greatest number is:", b)
+else:
+    print("Greatest number is:", c)
+
+
+
+[ ]
+num = int(input("Enter a number: "))
+
+if num % 2 == 0:
+    print("Number is Even")
+else:
+    print("Number is Odd")
+
+
+ch = input("Enter a character: ")
+
+if ch.isalpha():
+    if ch.isupper():
+        print("Uppercase alphabet")
+    else:
+        print("Lowercase alphabet")
+else:
+    print("Not an alphabet")
+
+[ ]
+ch = input("Enter input: ")
+
+if ch.isdigit():
+    print("It is a Number")
+elif ch.isalpha():
+    print("It is a Character")
+else:
+    print("Special Symbol")
+
+
+OUTPUT
+Enter first number: 10
+Enter second number: 20
+Enter third number: 30
+Greatest number is: 30
+Enter a number: 20
+Number is Even
+Enter a character: c
+Lowercase alphabet
+Enter input: 4
+It is a Number
+
+=== Code Execution Successful ===
+
