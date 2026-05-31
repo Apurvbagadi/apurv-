@@ -1,0 +1,15 @@
+={1:"prathamesh",2:"apurv",3:"AYUSH"}
+
+print(a)
+
+print(type(a))
+print(len(a))
+
+#access only key
+print(a.keys())
+
+#access only values 
+print(a.values())
+ 
+#indexing access
+print(a[3])
